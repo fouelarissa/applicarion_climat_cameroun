@@ -1,0 +1,5 @@
+variable,borne_basse,borne_haute,nb_outliers
+humidite,-8.375,136.625,0
+precipitations,-160.125,454.875,0
+vitesse_vent,-23.375,73.625,0
+temperature_moyenne,-22.058602383499593,41.80722618045837,0

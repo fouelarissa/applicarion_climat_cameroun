@@ -1,0 +1,11 @@
+region,saison,precipitation_moyenne,precipitation_mediane,effectif
+centre,saison_des_pluies,157.64150943396226,161.0,53
+centre,saison_sèche,167.93478260869566,171.5,46
+est,saison_des_pluies,128.54,106.5,50
+est,saison_sèche,157.75,152.0,36
+nord,saison_des_pluies,152.68627450980392,153.0,51
+nord,saison_sèche,132.28,134.0,50
+ouest,saison_des_pluies,139.87272727272727,118.0,55
+ouest,saison_sèche,143.15686274509804,121.0,51
+sud,saison_des_pluies,141.39655172413794,144.5,58
+sud,saison_sèche,155.02,152.5,50

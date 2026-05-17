@@ -1,0 +1,7 @@
+variable,type,missing,uniques
+humidite,int64,0,70
+precipitations,int64,0,237
+vitesse_vent,int64,0,50
+region,object,0,5
+saison,object,0,2
+temperature_moyenne,float64,0,500

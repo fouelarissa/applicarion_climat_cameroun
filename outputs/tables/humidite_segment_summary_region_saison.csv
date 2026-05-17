@@ -1,0 +1,11 @@
+region,saison,humidite_moyenne,humidite_mediane,effectif
+centre,saison_des_pluies,59.77358490566038,61.0,53
+centre,saison_sèche,66.56521739130434,70.0,46
+est,saison_des_pluies,60.94,53.5,50
+est,saison_sèche,67.63888888888889,65.5,36
+nord,saison_des_pluies,68.52941176470588,71.0,51
+nord,saison_sèche,67.6,65.0,50
+ouest,saison_des_pluies,69.74545454545455,70.0,55
+ouest,saison_sèche,63.549019607843135,65.0,51
+sud,saison_des_pluies,56.827586206896555,52.0,58
+sud,saison_sèche,63.52,62.0,50

@@ -1,0 +1,11 @@
+region,saison,vitesse_vent_moyenne,vitesse_vent_mediane,effectif
+centre,saison_des_pluies,29.50943396226415,33.0,53
+centre,saison_sèche,23.73913043478261,23.0,46
+est,saison_des_pluies,25.46,28.5,50
+est,saison_sèche,28.305555555555557,31.5,36
+nord,saison_des_pluies,23.470588235294116,23.0,51
+nord,saison_sèche,23.82,23.5,50
+ouest,saison_des_pluies,25.29090909090909,29.0,55
+ouest,saison_sèche,27.15686274509804,30.0,51
+sud,saison_des_pluies,24.844827586206897,25.5,58
+sud,saison_sèche,22.58,23.0,50

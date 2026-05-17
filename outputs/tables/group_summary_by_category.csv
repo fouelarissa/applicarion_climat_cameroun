@@ -1,0 +1,8 @@
+variable,saison,precipitations_moyen,precipitations_median,region
+saison,saison_des_pluies,144.0561797752809,142.0,
+saison,saison_sèche,150.51502145922746,148.0,
+region,,162.42424242424244,167.0,centre
+region,,140.7674418604651,141.5,est
+region,,142.58415841584159,137.0,nord
+region,,141.45283018867926,119.5,ouest
+region,,147.7037037037037,149.5,sud
